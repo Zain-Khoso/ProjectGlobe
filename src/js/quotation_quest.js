@@ -8,19 +8,19 @@ const fetch_btn = document.getElementById("fetch-btn");
 
 // Functions
 const getAQuote = async function () {
-    try {
-        const request = await fetch("https://animechan.xyz/api/random");
-        const data = await request.json();
+  try {
+    const request = await fetch("https://api.animechan.io/v1/quotes/random");
+    const data = await request.json();
 
-        anime_element.textContent = data["anime"];
-        character_element.textContent = data["character"];
-        quote_element.textContent = data["quote"];
-    } catch (error) {
-        anime_element.textContent = "ANIME";
-        character_element.textContent =
-            "Some Error Occured, Please try again later.";
-        quote_element.textContent = "QUOTE";
-    }
+    anime_element.textContent = data.data.anime.name;
+    character_element.textContent = data.data.character.name;
+    quote_element.textContent = data.data.content;
+  } catch (error) {
+    anime_element.textContent = "ANIME";
+    character_element.textContent =
+      "Some Error Occured, Please try again later.";
+    quote_element.textContent = "QUOTE";
+  }
 };
 
 // Event Listeners
