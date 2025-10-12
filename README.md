@@ -6,4 +6,4 @@ The goal behind Project Globe was to create a central hub of projects — each e
 
 ---
 
-Made with Problem Solving by [Zain Khoso](https://linkedin.com/in/zain-khoso)
+Made with Problem Solving by [Zain Khoso](https://zain-khoso.vercel.app)
